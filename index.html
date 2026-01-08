@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 1</title>
+    <script>
+  function goNext(e) {
+    e.preventDefault(); // ⛔ stop refresh
+
+    // if we are here, validation PASSED
+    window.location.href = "step2.html";
+  }
+</script>
+
+</head>
+<body>
+<form onsubmit="goNext(event)">
+  <fieldset>
+    <legend>Step 1</legend>
+
+    <label>Full Name:</label><br>
+    <input type="text" id="fname" placeholder="Enter your Full name" required><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="pwd" placeholder="Enter your Password" minlength="7" maxlength="14" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email" placeholder="Enter your Email" required><br><br>
+
+    <button type="submit">Submit</button>
+  </fieldset>
+</form>
+</body>
+</html>

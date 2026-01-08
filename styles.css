@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: lightblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.opening {
+    color: black;
+    margin-bottom: 20px;
+    position: relative;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.email {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.password {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.login-box {
+    background: white;
+    padding: 30px 40px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #1d2671;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: lightblue;
+}
+
+.reset {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #1d2671;
+  cursor: pointer;
+}
